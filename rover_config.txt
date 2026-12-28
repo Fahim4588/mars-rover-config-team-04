@@ -1,6 +1,6 @@
 Project: Mars Rover 
-Maximum Speed: 3 km/h 
-Communication Range: 500 m 
+Maximum Speed: 8 km/h 
+Communication Range: 500 m
 Navigation Mode: Autonomous 
 Camera Resolution: 1080p 
 Battery Capacity: 12000 mAh 
