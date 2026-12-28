@@ -1,0 +1,1 @@
+Member 5: Updated camera resolution to 1080p.
